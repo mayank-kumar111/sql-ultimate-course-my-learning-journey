@@ -39,4 +39,4 @@ Check off a topic only after completing the lesson, writing a query without copy
 | --- | --- | --- | --- |
 | — | — | — | — |
 
-Use the [course script index](../scripts/README.md) to find the corresponding examples.
+Use the [personal study modules](sql-notes/README.md) and [course script index](../scripts/README.md) to find the corresponding examples. Check a topic off only after you verify its output.

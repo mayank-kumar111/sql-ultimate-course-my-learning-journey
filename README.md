@@ -8,13 +8,14 @@
 
 A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Technology student at SKIT Jaipur. My goal is to develop practical SQL skills for data analytics, data science and AI/ML through exercises, notes and projects.
 
-**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Datasets](datasets/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
+**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Study notes](docs/sql-notes/README.md) · [Datasets](datasets/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
 
 ## Start here
 
 | Resource | Where to start |
 | --- | --- |
 | Local database setup | [Installation and verification](docs/SETUP.md) |
+| Personal study notes | [Six study modules and worked examples](docs/sql-notes/README.md) |
 | Course material | [SQL scripts](scripts/README.md) and [PDF notes](docs/README.md) |
 | Database schema | [Dataset guide](datasets/README.md) and [SalesDB model](docs/00_SalesDB_DataModel.png) |
 | Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
@@ -30,7 +31,7 @@ sql-ultimate-course-my-learning-journey/
 ├── assets/         # Repository presentation graphics
 ├── datasets/       # CSVs, database setup scripts and SQL Server backups
 ├── docs/           # Course PDFs, data model and personal learning guides
-├── scripts/        # Original numbered course SQL examples
+├── scripts/        # Original course SQL and separate personal practice
 ├── exercises/      # Personal SQL practice area
 ├── projects/       # Personal portfolio project area
 ├── .gitignore
@@ -48,7 +49,7 @@ sql-ultimate-course-my-learning-journey/
 | 04 — Optimization | Indexes, partitions, execution plans and AI-assisted SQL |
 | 05 — Projects | Data exploration, analytics and data warehousing |
 
-See [learning progress](docs/LEARNING_PROGRESS.md) for the detailed checklist. The presence of course files does not mean I have completed the corresponding topics.
+See [study notes](docs/sql-notes/README.md) and [learning progress](docs/LEARNING_PROGRESS.md) for the detailed checklist. The presence of course files does not mean I have completed the corresponding topics.
 
 ## Portfolio projects
 
