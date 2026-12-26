@@ -1,24 +1,33 @@
 # SQL Ultimate Course — My Learning Journey
 
+![SQL Ultimate Course banner: Mayank Kumar's learning journey in databases, T-SQL and analytics](assets/sql-learning-banner.svg)
+
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
 ![Learning](https://img.shields.io/badge/Status-Learning%20in%20progress-2563eb?style=flat-square)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
 A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Technology student at SKIT Jaipur. My goal is to develop practical SQL skills for data analytics, data science and AI/ML through exercises, notes and projects.
 
+**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Datasets](datasets/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
+
 ## Start here
 
-- [Set up SQL Server and SSMS](docs/SETUP.md)
-- [Follow the learning roadmap](docs/LEARNING_PROGRESS.md)
-- [Browse the SQL course scripts](scripts/README.md)
-- [Explore the datasets and schema](datasets/README.md)
-- [Course documentation](docs/README.md)
-- [Practice exercises](exercises/README.md) · [Portfolio projects](projects/README.md)
+| Resource | Where to start |
+| --- | --- |
+| Local database setup | [Installation and verification](docs/SETUP.md) |
+| Course material | [SQL scripts](scripts/README.md) and [PDF notes](docs/README.md) |
+| Database schema | [Dataset guide](datasets/README.md) and [SalesDB model](docs/00_SalesDB_DataModel.png) |
+| Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
+| Personal practice | [Exercises](exercises/README.md) |
+| Portfolio | [Project plans](projects/README.md) |
+
+Start with the setup guide, then work through the numbered examples and record your progress in the checklist.
 
 ## Repository structure
 
 ```text
 sql-ultimate-course-my-learning-journey/
+├── assets/         # Repository presentation graphics
 ├── datasets/       # CSVs, database setup scripts and SQL Server backups
 ├── docs/           # Course PDFs, data model and personal learning guides
 ├── scripts/        # Original numbered course SQL examples
@@ -40,6 +49,16 @@ sql-ultimate-course-my-learning-journey/
 | 05 — Projects | Data exploration, analytics and data warehousing |
 
 See [learning progress](docs/LEARNING_PROGRESS.md) for the detailed checklist. The presence of course files does not mean I have completed the corresponding topics.
+
+## Portfolio projects
+
+| Project | Focus | Status |
+| --- | --- | --- |
+| Sales exploratory data analysis | Data quality and descriptive metrics | Planned |
+| Advanced sales analytics | Trends, segmentation and product performance | Planned |
+| Data warehouse | ETL, dimensional modeling and validation | Planned |
+
+[View project plans](projects/README.md). Results will be added after implementation and local verification.
 
 ## Tools
 
