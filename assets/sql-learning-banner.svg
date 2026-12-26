@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">SQL Ultimate Course — Mayank Kumar's learning journey</title>
+  <desc id="desc">A navy banner with cyan database and query-window illustrations. SQL fundamentals, T-SQL and analytics.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1224"/>
+      <stop offset="1" stop-color="#142b48"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#7dd3fc" stroke-opacity=".08"/>
+    </pattern>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#60a5fa"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <rect x="20" y="20" width="1160" height="320" rx="16" fill="none" stroke="#94a3b8" stroke-opacity=".16"/>
+  <path d="M60 54H148" stroke="url(#accent)" stroke-width="5" stroke-linecap="round"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif">
+    <text x="60" y="91" font-size="19" font-weight="700" letter-spacing="2.5" fill="#67e8f9">MAYANK KUMAR</text>
+    <text x="57" y="158" font-size="48" font-weight="700" fill="#f8fafc">SQL Ultimate Course</text>
+    <text x="60" y="209" font-size="36" font-weight="700" fill="#93c5fd">My Learning Journey</text>
+    <text x="60" y="262" font-size="21" fill="#cbd5e1">Databases · T-SQL · Data Analytics</text>
+    <text x="60" y="302" font-size="16" fill="#9bb3cf">A hands-on SQL portfolio</text>
+  </g>
+  <g fill="none" stroke="#60a5fa" stroke-opacity=".65" stroke-width="2">
+    <path d="M839 151H875V105H907"/>
+    <path d="M839 209H875V254H907"/>
+    <circle cx="875" cy="151" r="4" fill="#67e8f9"/>
+    <circle cx="875" cy="209" r="4" fill="#67e8f9"/>
+  </g>
+  <g>
+    <path d="M685 128v102c0 19 35 34 78 34s78-15 78-34V128" fill="#12263e" stroke="#67e8f9" stroke-width="2.5"/>
+    <ellipse cx="763" cy="128" rx="78" ry="34" fill="#1e4564" stroke="#67e8f9" stroke-width="2.5"/>
+    <path d="M685 162c0 19 35 34 78 34s78-15 78-34M685 196c0 19 35 34 78 34s78-15 78-34" fill="none" stroke="#67e8f9" stroke-opacity=".8" stroke-width="2"/>
+    <circle cx="810" cy="178" r="4" fill="#a5f3fc"/>
+    <circle cx="810" cy="212" r="4" fill="#a5f3fc"/>
+    <circle cx="810" cy="246" r="4" fill="#a5f3fc"/>
+  </g>
+  <g font-family="DejaVu Sans Mono,monospace">
+    <rect x="907" y="65" width="223" height="108" rx="9" fill="#0b192d" stroke="#54789b"/>
+    <path d="M907 90H1130" stroke="#54789b"/>
+    <circle cx="920" cy="78" r="3" fill="#fb7185"/>
+    <circle cx="931" cy="78" r="3" fill="#facc15"/>
+    <circle cx="942" cy="78" r="3" fill="#34d399"/>
+    <text x="921" y="116" font-size="14" font-weight="bold" fill="#67e8f9">SELECT</text>
+    <text x="987" y="116" font-size="14" fill="#e2e8f0">*</text>
+    <text x="921" y="140" font-size="14" font-weight="bold" fill="#67e8f9">FROM</text>
+    <text x="970" y="140" font-size="14" fill="#e2e8f0">Customers;</text>
+    <rect x="907" y="191" width="223" height="106" rx="9" fill="#0b192d" stroke="#54789b"/>
+    <rect x="918" y="204" width="201" height="19" rx="4" fill="#1d3654"/>
+    <path d="M918 247H1119M918 271H1119M982 204V284M1050 204V284" stroke="#33516e"/>
+    <g fill="#80bddc">
+      <rect x="928" y="211" width="36" height="4" rx="2"/>
+      <rect x="992" y="211" width="40" height="4" rx="2"/>
+      <rect x="1060" y="211" width="45" height="4" rx="2"/>
+    </g>
+    <g fill="#7ba4bf">
+      <rect x="928" y="233" width="23" height="5" rx="2"/>
+      <rect x="992" y="233" width="47" height="5" rx="2"/>
+      <rect x="1060" y="233" width="31" height="5" rx="2"/>
+      <rect x="928" y="256" width="30" height="5" rx="2"/>
+      <rect x="992" y="256" width="34" height="5" rx="2"/>
+      <rect x="1060" y="256" width="42" height="5" rx="2"/>
+      <rect x="928" y="278" width="20" height="5" rx="2"/>
+      <rect x="992" y="278" width="43" height="5" rx="2"/>
+      <rect x="1060" y="278" width="29" height="5" rx="2"/>
+    </g>
+  </g>
+</svg>
