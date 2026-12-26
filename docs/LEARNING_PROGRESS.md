@@ -27,6 +27,16 @@ Check off a topic only after completing the lesson, writing a query without copy
 - [ ] Indexes, partitions and execution plans
 - [ ] AI-assisted SQL with manual validation
 
+## Interview and coding practice
+
+- [ ] Complete 10 beginner challenges independently
+- [ ] Complete 10 intermediate challenges independently
+- [ ] Complete 10 advanced challenges independently
+- [ ] Review 36 interview questions and practise follow-ups aloud
+- [ ] Complete one timed mock interview using the scoring rubric
+
+See the [challenge guide](../exercises/README.md).
+
 ## Portfolio projects
 
 - [ ] Exploratory data analysis
