@@ -31,6 +31,8 @@ SQL Server backups are also present in [sql-server/](sql-server/). Review initia
 
 Logical relationships: Orders.CustomerID → Customers.CustomerID; Orders.ProductID → Products.ProductID; Orders.SalesPersonID → Employees.EmployeeID; Employees.ManagerID → Employees.EmployeeID. The supplied SQL Server setup defines primary keys but does not enforce these as foreign keys. Archive order identifiers may repeat.
 
+For the complete SQL Server schema, see the [database architecture guide](../docs/database-architecture/README.md), [data dictionary](../docs/database-architecture/DATA_DICTIONARY.md), and [relationship and data-quality guide](../docs/database-architecture/RELATIONSHIPS_AND_QUALITY.md).
+
 See the [original SalesDB data model](../docs/00_SalesDB_DataModel.png).
 
 These sample tables are useful for joins, aggregation, ranking and data-quality checks. They contain intentional edge cases, so do not silently assume every row is clean.

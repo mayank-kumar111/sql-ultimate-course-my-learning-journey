@@ -3,6 +3,7 @@
 ## Personal learning guides
 
 - [SQL study notes and worked examples](sql-notes/README.md)
+- [Database architecture, ER diagrams and data dictionary](database-architecture/README.md)
 - [Setup and verification](SETUP.md)
 - [Learning progress tracker](LEARNING_PROGRESS.md)
 - [Dataset reference](../datasets/README.md)
