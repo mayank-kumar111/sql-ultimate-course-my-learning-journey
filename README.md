@@ -1,161 +1,66 @@
-# 🚀 SQL Ultimate Course – My Learning Journey
+# SQL Ultimate Course — My Learning Journey
 
-Welcome to my **SQL Ultimate Course Repository!**
+![SQL Server](https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![Learning](https://img.shields.io/badge/Status-Learning%20in%20progress-2563eb?style=flat-square)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)](LICENSE)
 
-This repository documents my journey of learning SQL, starting from the fundamentals and progressing towards advanced SQL concepts, data analysis, and real-world database projects.
+A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Technology student at SKIT Jaipur. My goal is to develop practical SQL skills for data analytics, data science and AI/ML through exercises, notes and projects.
 
-My goal is to build strong SQL skills for **Data Analytics, Data Science, and AI/ML roles** through hands-on practice and practical projects.
+## Start here
 
----
+- [Set up SQL Server and SSMS](docs/SETUP.md)
+- [Follow the learning roadmap](docs/LEARNING_PROGRESS.md)
+- [Browse the SQL course scripts](scripts/README.md)
+- [Explore the datasets and schema](datasets/README.md)
+- [Course documentation](docs/README.md)
+- [Practice exercises](exercises/README.md) · [Portfolio projects](projects/README.md)
 
-## 🎯 Learning Objectives
-
-- Understand relational databases and SQL fundamentals.
-- Learn to write efficient SQL queries.
-- Work with real-world datasets.
-- Master joins, subqueries, CTEs, and window functions.
-- Perform data cleaning and exploratory data analysis.
-- Build practical SQL projects.
-- Develop SQL skills for technical interviews.
-
----
-
-## 🛠️ Tools & Technologies
-
-| Tool                                | Purpose                                |
-| ----------------------------------- | -------------------------------------- |
-| Microsoft SQL Server                | Database management system             |
-| SQL Server Management Studio (SSMS) | Writing and executing SQL queries      |
-| Git & GitHub                        | Version control and project management |
-| CSV Datasets                        | Hands-on SQL practice                  |
-
-### Installation & Resources
-
-- [SQL Server Express](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
-- [SQL Server Management Studio](https://learn.microsoft.com/en-us/sql/ssms/download-sql-server-management-studio-ssms)
-- [SQL Ultimate Course](https://youtu.be/SSKVgrwhzus)
-- [Course Materials](https://www.datawithbaraa.com/sql-introduction/sql-ultimate-course/)
-
----
-
-## 📚 Repository Structure
+## Repository structure
 
 ```text
-SQL-Ultimate-Course/
-│
-├── datasets/
-│   └── Raw CSV datasets (ERP and CRM)
-│
-├── docs/
-│   └── Course documentation and notes
-│
-├── scripts/
-│   └── SQL practice scripts
-│
+sql-ultimate-course-my-learning-journey/
+├── datasets/       # CSVs, database setup scripts and SQL Server backups
+├── docs/           # Course PDFs, data model and personal learning guides
+├── scripts/        # Original numbered course SQL examples
+├── exercises/      # Personal SQL practice area
+├── projects/       # Personal portfolio project area
+├── .gitignore
+├── LICENSE
 └── README.md
 ```
 
----
+## Learning roadmap
 
-## 🗺️ Learning Roadmap
+| Stage | Topics |
+| --- | --- |
+| 01 — Fundamentals | SELECT, filtering, sorting, DDL and DML |
+| 02 — Intermediate | Joins, set operations, row-level functions, NULLs and aggregation |
+| 03 — Advanced | Window functions, subqueries, CTEs, views, temporary tables, procedures and triggers |
+| 04 — Optimization | Indexes, partitions, execution plans and AI-assisted SQL |
+| 05 — Projects | Data exploration, analytics and data warehousing |
 
-My SQL learning roadmap:
+See [learning progress](docs/LEARNING_PROGRESS.md) for the detailed checklist. The presence of course files does not mean I have completed the corresponding topics.
 
-- [ ] **01. SQL Fundamentals**
+## Tools
 
-  - Introduction to databases
-  - SQL syntax and data types
-  - SELECT, FROM, WHERE
-  - ORDER BY and DISTINCT
-  - TOP and filtering
+| Tool | Purpose |
+| --- | --- |
+| Microsoft SQL Server Express | Primary practice database |
+| SQL Server Management Studio (SSMS) | Execute and inspect T-SQL queries |
+| Git and GitHub | Version control and learning documentation |
+| MySQL and PostgreSQL | Alternative dataset setup options; SQL syntax can differ |
 
-- [ ] **02. SQL Intermediate**
+## Course resources and attribution
 
-  - Aggregate functions
-  - GROUP BY and HAVING
-  - JOIN operations
-  - CASE statements
-  - NULL handling
+This is my personal learning adaptation of the original [SQL Ultimate Course](https://github.com/DataWithBaraa/sql-ultimate-course) by **Baraa Khatib Salkini (Data With Baraa)**. The supplied scripts, datasets, diagrams and PDFs are original course materials, not projects authored by me.
 
-- [ ] **03. Advanced SQL**
+- [SQL full course video](https://youtu.be/SSKVgrwhzus) · [Course materials](https://www.datawithbaraa.com/sql-introduction/sql-ultimate-course/)
+- [Original data warehouse project](https://github.com/DataWithBaraa/sql-data-warehouse-project)
+- [Original SQL analytics project](https://github.com/DataWithBaraa/sql-data-analytics-project)
+- [Tableau course](https://www.youtube.com/watch?v=K3pXnbniUcM) · [Tableau Public](https://public.tableau.com/app/profile/baraa.salkini/vizzes)
 
-  - Subqueries
-  - Common Table Expressions (CTEs)
-  - Window functions
-  - Views
-  - Stored procedures
+Personal exercises and projects will be clearly distinguished from the course examples. The original [MIT License](LICENSE) and copyright notice are retained.
 
-- [ ] **04. Data Analysis with SQL**
+## Connect
 
-  - Data exploration
-  - Data cleaning
-  - Exploratory Data Analysis (EDA)
-  - Business insights
-  - Analytical queries
-
-- [ ] **05. SQL Projects**
-
-  - SQL Data Warehouse Project
-  - SQL Exploratory Data Analysis Project
-  - SQL Advanced Data Analysis Project
-
----
-
-## 💻 Projects & Practical Learning
-
-| Project                | Description                                 | Status      |
-| ---------------------- | ------------------------------------------- | ----------- |
-| SQL Fundamentals       | Basic SQL queries and operations            | In Progress |
-| SQL Data Warehouse     | Database architecture and ETL concepts      | Planned     |
-| SQL EDA                | Exploring datasets and discovering insights | Planned     |
-| Advanced SQL Analytics | Business analysis using SQL                 | Planned     |
-
----
-
-## 📖 Learning Resources
-
-The following resources support my learning journey.
-
-**SQL**
-
-- [SQL Full Course – Data With Baraa](https://youtu.be/SSKVgrwhzus)
-- [SQL Ultimate Course Materials](https://www.datawithbaraa.com/sql-introduction/sql-ultimate-course/)
-- [SQL Data Warehouse Project](https://github.com/DataWithBaraa/sql-data-warehouse-project)
-- [SQL Data Analytics Project](https://github.com/DataWithBaraa/sql-data-analytics-project)
-
-**Additional Learning**
-
-- [Tableau Full Course](https://www.youtube.com/watch?v=K3pXnbniUcM)
-- [Tableau Public](https://public.tableau.com/app/profile/baraa.salkini/vizzes)
-
-*Course materials and projects are credited to their original creator, [Baraa Khatib Salkini – Data With Baraa](https://www.datawithbaraa.com/).*
-
----
-
-## 📈 My Learning Progress
-
-I will continuously update this repository as I learn new concepts, solve SQL problems, and complete projects.
-
-My focus is not just learning SQL syntax but understanding how SQL is used to solve real-world problems.
-
----
-
-## 🤝 Connect
-
-I'm continuously learning and building projects in:
-
-- Python
-- SQL & Data Analytics
-- Machine Learning
-- Artificial Intelligence
-- Generative AI
-
-Feel free to explore my repositories and follow my learning journey!
-
-**GitHub:** [My GitHub Profile](https://github.com/mayank-kumar111)
-
----
-
-⭐ If you find my learning journey useful, feel free to star this repository!
-
-**Keep Learning. Keep Building. Keep Growing.** 🚀
+[Mayank Kumar on GitHub](https://github.com/mayank-kumar111)

@@ -1,0 +1,23 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.sqlproj.user
+*.suo
+*.user
+
+# Local working files (keep the original datasets/ backups tracked)
+local/
+*.mdf
+*.ndf
+*.ldf
+
+# Editor and operating system
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary output and logs
+*.log
+*.tmp
