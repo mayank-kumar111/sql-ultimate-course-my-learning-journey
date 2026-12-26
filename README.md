@@ -19,7 +19,7 @@ A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Techno
 | Course material | [SQL scripts](scripts/README.md) and [PDF notes](docs/README.md) |
 | Database schema | [Dataset guide](datasets/README.md) and [SalesDB model](docs/00_SalesDB_DataModel.png) |
 | Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
-| Personal practice | [Exercises](exercises/README.md) |
+| Personal practice | [30 coding challenges and 36 interview Q&A](exercises/README.md) |
 | Portfolio | [Project plans](projects/README.md) |
 
 Start with the setup guide, then work through the numbered examples and record your progress in the checklist.
