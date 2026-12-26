@@ -1,0 +1,23 @@
+digraph Schema {
+  graph [rankdir=LR, bgcolor="#ffffff", fontname="DejaVu Sans", fontsize=16, pad=0.35, nodesep=0.65, ranksep=1.05, splines=polyline, labelloc=t, labeljust=l, color="#cbd5e1"];
+  node [shape=plain, fontname="DejaVu Sans", fontsize=12];
+  edge [style=dashed, color="#64748b", fontname="DejaVu Sans", fontsize=10, fontcolor="#334155", arrowsize=0.7, arrowhead=vee];
+  label="SalesDB  |  Current sales and archive\nDashed links = logical joins only  |  Blue: current, tan: archive";
+  customers [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#1e3a5f" ALIGN="LEFT"><FONT COLOR="white"><B>Sales.Customers</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> CustomerID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">FirstName · LastName</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Country · Score</FONT></TD></TR></TABLE>>];
+  products [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#1e3a5f" ALIGN="LEFT"><FONT COLOR="white"><B>Sales.Products</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> ProductID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Product · Category</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Price</FONT></TD></TR></TABLE>>];
+  employees [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#1e3a5f" ALIGN="LEFT"><FONT COLOR="white"><B>Sales.Employees</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> EmployeeID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> ManagerID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Department · Salary</FONT></TD></TR></TABLE>>];
+  orders [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#176c78" ALIGN="LEFT"><FONT COLOR="white"><B>Sales.Orders</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> OrderID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> CustomerID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> ProductID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> SalesPersonID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">OrderDate · ShipDate</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Quantity · Sales</FONT></TD></TR></TABLE>>];
+  archive [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#775529" ALIGN="LEFT"><FONT COLOR="white"><B>Sales.OrdersArchive</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d"><B>NO PK</B> OrderID may repeat</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> CustomerID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> ProductID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> SalesPersonID</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">CreationTime · OrderDate</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">Historical records</FONT></TD></TR></TABLE>>];
+  {rank=same; customers; products; employees;}
+  {rank=same; orders; archive;}
+  customers -> orders [label="CustomerID"];
+  products -> orders [label="ProductID"];
+  employees -> orders [label="SalesPersonID"];
+  customers -> archive [color="#a88c60"];
+  products -> archive [color="#a88c60"];
+  employees -> archive [color="#a88c60"];
+  employees -> employees [label="ManagerID"];
+  customers -> products [style=invis,weight=5];
+  products -> employees [style=invis,weight=5];
+  orders -> archive [style=invis,weight=4];
+}

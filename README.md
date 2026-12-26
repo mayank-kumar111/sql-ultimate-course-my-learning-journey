@@ -8,7 +8,7 @@
 
 A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Technology student at SKIT Jaipur. My goal is to develop practical SQL skills for data analytics, data science and AI/ML through exercises, notes and projects.
 
-**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Study notes](docs/sql-notes/README.md) · [Datasets](datasets/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
+**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Study notes](docs/sql-notes/README.md) · [Datasets](datasets/README.md) · [Architecture](docs/database-architecture/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
 
 ## Start here
 
@@ -17,7 +17,7 @@ A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Techno
 | Local database setup | [Installation and verification](docs/SETUP.md) |
 | Personal study notes | [Six study modules and worked examples](docs/sql-notes/README.md) |
 | Course material | [SQL scripts](scripts/README.md) and [PDF notes](docs/README.md) |
-| Database schema | [Dataset guide](datasets/README.md) and [SalesDB model](docs/00_SalesDB_DataModel.png) |
+| Database schema | [Database architecture and ER diagrams](docs/database-architecture/README.md) · [Dataset guide](datasets/README.md) |
 | Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
 | Personal practice | [30 coding challenges and 36 interview Q&A](exercises/README.md) |
 | Portfolio | [Project plans](projects/README.md) |

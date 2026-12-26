@@ -37,6 +37,14 @@ Check off a topic only after completing the lesson, writing a query without copy
 
 See the [challenge guide](../exercises/README.md).
 
+## Database architecture practice
+
+- [ ] Study both database diagrams and trace logical joins
+- [ ] Review the data dictionary and distinguish PKs from unenforced references
+- [ ] Run the schema audit and explain differences from the seed baseline
+
+See the [database architecture guide](database-architecture/README.md).
+
 ## Portfolio projects
 
 - [ ] Exploratory data analysis

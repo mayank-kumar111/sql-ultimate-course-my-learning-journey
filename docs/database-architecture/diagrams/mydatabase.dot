@@ -1,0 +1,9 @@
+digraph Schema {
+  graph [rankdir=LR, bgcolor="#ffffff", fontname="DejaVu Sans", fontsize=16, pad=0.35, nodesep=0.65, ranksep=1.05, splines=polyline, labelloc=t, labeljust=l, color="#cbd5e1"];
+  node [shape=plain, fontname="DejaVu Sans", fontsize=12];
+  edge [style=dashed, color="#64748b", fontname="DejaVu Sans", fontsize=10, fontcolor="#334155", arrowsize=0.7, arrowhead=vee];
+  label="MyDatabase  |  Beginner practice schema\nDashed arrows: logical joins, not enforced foreign keys";
+  customers [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#1e3a5f" ALIGN="LEFT"><FONT COLOR="white"><B>dbo.customers</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> id · INT</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">first_name · VARCHAR(50)</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">country · VARCHAR(50)</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">score · INT</FONT></TD></TR></TABLE>>];
+  orders [label=<<TABLE BORDER="1" CELLBORDER="0" CELLSPACING="0" CELLPADDING="8" COLOR="#b5c5d7" BGCOLOR="#f8fafc"><TR><TD BGCOLOR="#176c78" ALIGN="LEFT"><FONT COLOR="white"><B>dbo.orders</B></FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#126f50"><B>PK</B> order_id · INT</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#275f88"><B>REF</B> customer_id · INT</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">order_date · DATE</FONT></TD></TR><TR><TD ALIGN="LEFT"><FONT COLOR="#35475d">sales · INT</FONT></TD></TR></TABLE>>];
+  customers -> orders [label="id = customer_id",taillabel="0..1",headlabel="0..*",labeldistance=1.7];
+}
