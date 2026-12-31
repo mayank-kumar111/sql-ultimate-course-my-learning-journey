@@ -20,7 +20,7 @@ A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Techno
 | Database schema | [Database architecture and ER diagrams](docs/database-architecture/README.md) · [Dataset guide](datasets/README.md) |
 | Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
 | Personal practice | [30 coding challenges and 36 interview Q&A](exercises/README.md) |
-| Portfolio | [Project plans](projects/README.md) |
+| Portfolio | [Three SQL case studies](projects/README.md) |
 
 Start with the setup guide, then work through the numbered examples and record your progress in the checklist.
 
@@ -53,13 +53,13 @@ See [study notes](docs/sql-notes/README.md) and [learning progress](docs/LEARNIN
 
 ## Portfolio projects
 
-| Project | Focus | Status |
-| --- | --- | --- |
-| Sales exploratory data analysis | Data quality and descriptive metrics | Planned |
-| Advanced sales analytics | Trends, segmentation and product performance | Planned |
-| Data warehouse | ETL, dimensional modeling and validation | Planned |
+| Project | Deliverable |
+| --- | --- |
+| [Sales exploratory data analysis](projects/sales-eda/README.md) | Trace a 120-unit discrepancy to two orders |
+| [Advanced sales analytics](projects/sales-analytics/README.md) | Compare observed months, buyer frequency and category leaders |
+| [Sales data warehouse](projects/sales-warehouse/README.md) | Stage and reconcile a repeatable dimensional load |
 
-[View project plans](projects/README.md). Results will be added after implementation and local verification.
+[Run order and verification scope](projects/README.md)
 
 ## Tools
 
