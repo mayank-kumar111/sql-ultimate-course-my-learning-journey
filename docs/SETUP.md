@@ -52,3 +52,7 @@ Start with [SELECT queries](../scripts/01_Query_Data_SELECT.sql) in MyDatabase. 
 Read and run individual examples rather than executing every statement together. Some intentionally demonstrate errors, create/drop objects or update sample data. Reset only your disposable practice database if needed.
 
 For other database engines, see [dataset documentation](../datasets/README.md). MySQL and PostgreSQL initialization scripts are included, but the T-SQL course examples are not all portable.
+
+## 6. Complete the repository verification
+
+Use the [final review and native SQL Server acceptance checklist](FINAL_REVIEW.md) to run the architecture audit, practice scripts, coding challenges and portfolio projects in order. Record actual output before checking off learning milestones.
