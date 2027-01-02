@@ -51,6 +51,11 @@ See the [database architecture guide](database-architecture/README.md).
 - [ ] Advanced sales analytics
 - [ ] Data warehouse and ETL
 
+## Local verification
+
+- [ ] Run the documentation checker
+- [ ] Execute and record the [native SQL Server acceptance checks](FINAL_REVIEW.md)
+
 ## Practice log
 
 | Date | Topic | Script or exercise | What I learned |

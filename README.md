@@ -8,7 +8,7 @@
 
 A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Technology student at SKIT Jaipur. My goal is to develop practical SQL skills for data analytics, data science and AI/ML through exercises, notes and projects.
 
-**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Study notes](docs/sql-notes/README.md) · [Datasets](datasets/README.md) · [Architecture](docs/database-architecture/README.md) · [Projects](projects/README.md) · [Credits](#course-resources-and-attribution)
+**Quick navigation:** [Setup](docs/SETUP.md) · [Roadmap](#learning-roadmap) · [Scripts](scripts/README.md) · [Study notes](docs/sql-notes/README.md) · [Datasets](datasets/README.md) · [Architecture](docs/database-architecture/README.md) · [Projects](projects/README.md) · [Final review](docs/FINAL_REVIEW.md) · [Credits](#course-resources-and-attribution)
 
 ## Start here
 
@@ -21,6 +21,7 @@ A hands-on SQL learning portfolio by **Mayank Kumar**, B.Tech Information Techno
 | Learning checklist | [Track topics and practice](docs/LEARNING_PROGRESS.md) |
 | Personal practice | [30 coding challenges and 36 interview Q&A](exercises/README.md) |
 | Portfolio | [Three SQL case studies](projects/README.md) |
+| Verification | [Final review and SSMS acceptance checklist](docs/FINAL_REVIEW.md) |
 
 Start with the setup guide, then work through the numbered examples and record your progress in the checklist.
 
@@ -79,7 +80,7 @@ This is my personal learning adaptation of the original [SQL Ultimate Course](ht
 - [Original SQL analytics project](https://github.com/DataWithBaraa/sql-data-analytics-project)
 - [Tableau course](https://www.youtube.com/watch?v=K3pXnbniUcM) · [Tableau Public](https://public.tableau.com/app/profile/baraa.salkini/vizzes)
 
-Personal exercises and projects will be clearly distinguished from the course examples. The original [MIT License](LICENSE) and copyright notice are retained.
+Personal exercises and projects are distinguished from the course examples. The original [MIT License](LICENSE) and copyright notice are retained.
 
 ## Connect
 
